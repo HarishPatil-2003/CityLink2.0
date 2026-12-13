@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Smart Nashik",
+    "slug": "smart-nashik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.smartnashik.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B5FFF"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Smart Nashik to show nearby bus stops and live transit distance."
+        }
+      ]
+    ]
+  }
+}

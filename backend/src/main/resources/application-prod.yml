@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/smart_nashik}
+    username: ${SPRING_DATASOURCE_USERNAME:smart_nashik}
+    password: ${SPRING_DATASOURCE_PASSWORD:smart_nashik_dev_password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
